@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarea - Cartel Científico Interactivo</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome para íconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Configuración de Identidad Visual del Colegio Escolaris -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        orangeEscolaris: '#db6015',
+                        yellowEscolaris: '#f7be00',
+                        blueEscolaris: '#244b5a',
+                        redEscolaris: '#993921',
+                        bgLightEscolaris: '#f0f8ff',
+                    },
+                    fontFamily: {
+                        sans: ['Segoe UI', 'Tahoma', 'Geneva', 'Verdana', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { background-color: #f0f8ff; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: transparent; }
+        ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 10px; }
+        ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+    </style>
+</head>
+<body class="text-blueEscolaris antialiased p-4 md:p-8">
+
+    <div class="max-w-4xl mx-auto bg-white rounded-2xl shadow-xl overflow-hidden border-t-8 border-orangeEscolaris">
+        
+        <!-- ENCABEZADO -->
+        <div class="bg-blueEscolaris text-white p-6 md:p-8 relative overflow-hidden">
+            <!-- Patrón de fondo sutil -->
+            <div class="absolute top-0 right-0 opacity-10 text-9xl transform translate-x-8 -translate-y-8">
+                <i class="fas fa-microscope"></i>
+            </div>
+            
+            <div class="relative z-10">
+                <div class="inline-block bg-yellowEscolaris text-blueEscolaris px-4 py-1 rounded-full text-sm font-bold mb-4">
+                    Tarea Asignada
+                </div>
+                <h1 class="text-3xl md:text-4xl font-extrabold mb-4">📝 Cartel Científico Interactivo</h1>
+                
+                <div class="flex flex-wrap gap-4 text-sm md:text-base font-semibold">
+                    <div class="flex items-center gap-2 bg-white/20 px-4 py-2 rounded-lg">
+                        <i class="fas fa-book-open text-yellowEscolaris"></i>
+                        <span>Biología</span>
+                    </div>
+                    <div class="flex items-center gap-2 bg-white/20 px-4 py-2 rounded-lg">
+                        <i class="fas fa-user-graduate text-yellowEscolaris"></i>
+                        <span>5° Bachillerato</span>
+                    </div>
+                    <div class="flex items-center gap-2 bg-orangeEscolaris px-4 py-2 rounded-lg">
+                        <i class="fas fa-star text-white"></i>
+                        <span>Valor: [Ingresa aquí el punteo]</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- CONTENIDO DE LA TAREA -->
+        <div class="p-6 md:p-8 space-y-8">
+
+            <!-- 1. OBJETIVO -->
+            <section class="flex gap-4 items-start">
+                <div class="bg-bgLightEscolaris text-orangeEscolaris p-3 rounded-full flex-shrink-0">
+                    <i class="fas fa-bullseye text-2xl"></i>
+                </div>
+                <div>
+                    <h2 class="text-2xl font-bold mb-2 text-blueEscolaris">Objetivo de la Tarea</h2>
+                    <p class="text-gray-700">Demostrar tu comprensión sobre los temas vistos en la lección mediante la creación de un cartel visual, creativo y educativo.</p>
+                </div>
+            </section>
+
+            <!-- 2. TEMA DEL CARTEL -->
+            <section class="bg-bgLightEscolaris p-6 rounded-xl border border-blueEscolaris/20">
+                <div class="flex items-center gap-3 mb-4">
+                    <i class="fas fa-brain text-2xl text-redEscolaris"></i>
+                    <h2 class="text-2xl font-bold text-blueEscolaris">Tema del Cartel</h2>
+                </div>
+                <p class="text-gray-700 mb-4">Elige <strong>UNO</strong> de los siguientes temas estudiados en nuestra guía interactiva para tu cartel:</p>
+                <ul class="space-y-3 text-gray-700">
+                    <li class="flex items-start gap-3">
+                        <i class="fas fa-check-circle text-orangeEscolaris mt-1"></i>
+                        <span><strong>El poder de la Biotecnología Multidisciplinaria</strong> (Cómo la biología, química, medicina e ingeniería se unen).</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <i class="fas fa-check-circle text-orangeEscolaris mt-1"></i>
+                        <span><strong>La Teoría de la Evolución</strong> (La adaptación y la selección natural).</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <i class="fas fa-check-circle text-orangeEscolaris mt-1"></i>
+                        <span><strong>El Viaje de la Vida a través de las Eras Geológicas</strong> (Desde el primer organismo hasta el ser humano).</span>
+                    </li>
+                </ul>
+            </section>
+
+            <!-- 3. INSTRUCCIONES -->
+            <section>
+                <div class="flex items-center gap-3 mb-6">
+                    <i class="fas fa-tools text-2xl text-yellowEscolaris"></i>
+                    <h2 class="text-2xl font-bold text-blueEscolaris">Instrucciones de Elaboración y Entrega</h2>
+                </div>
+                
+                <p class="text-gray-700 mb-6 bg-yellowEscolaris/20 p-4 rounded-lg border-l-4 border-yellowEscolaris">
+                    <i class="fas fa-info-circle mr-2 text-blueEscolaris"></i>Tu cartel debe incluir <strong>título, imágenes (o dibujos) y la explicación de al menos dos conceptos clave</strong> del tema que elegiste.
+                </p>
+
+                <p class="font-bold text-lg mb-4 text-center">Para realizar tu cartel, debes elegir UNA de las siguientes dos modalidades:</p>
+
+                <div class="grid md:grid-cols-2 gap-6">
+                    <!-- Opción A: IA -->
+                    <div class="bg-white border-2 border-blueEscolaris rounded-xl p-6 shadow-sm hover:shadow-md transition-shadow relative overflow-hidden">
+                        <div class="absolute top-0 right-0 bg-blueEscolaris text-white px-3 py-1 rounded-bl-lg font-bold text-sm">Opción A</div>
+                        <i class="fas fa-robot text-4xl text-blueEscolaris mb-4"></i>
+                        <h3 class="text-xl font-bold text-blueEscolaris mb-3">Cartel generado con Inteligencia Artificial (IA)</h3>
+                        <p class="text-sm text-gray-600 mb-4">Si decides apoyar tu proceso creativo utilizando herramientas como Midjourney, DALL-E, Canva AI, etc., debes entregar:</p>
+                        <ul class="space-y-3 text-sm text-gray-700">
+                            <li class="flex gap-2"><i class="fas fa-image text-orangeEscolaris mt-1"></i> <strong>El Cartel Digital:</strong> La imagen final generada.</li>
+                            <li class="flex gap-2"><i class="fas fa-file-alt text-orangeEscolaris mt-1"></i> <strong>Transparencia IA:</strong> Un documento indicando el nombre de la IA usada y el prompt (instrucción exacta).</li>
+                            <li class="flex gap-2"><i class="fas fa-microphone text-orangeEscolaris mt-1"></i> <strong>Sustentación:</strong> Un video o audio (1-2 min) explicando el cartel con tus palabras. <em class="text-xs text-gray-500 block mt-1">(La IA hace el dibujo, pero el aprendizaje debe salir de ti).</em></li>
+                        </ul>
+                    </div>
+
+                    <!-- Opción B: Manual -->
+                    <div class="bg-white border-2 border-orangeEscolaris rounded-xl p-6 shadow-sm hover:shadow-md transition-shadow relative overflow-hidden">
+                        <div class="absolute top-0 right-0 bg-orangeEscolaris text-white px-3 py-1 rounded-bl-lg font-bold text-sm">Opción B</div>
+                        <i class="fas fa-paint-brush text-4xl text-orangeEscolaris mb-4"></i>
+                        <h3 class="text-xl font-bold text-blueEscolaris mb-3">Cartel Manual / Tradicional</h3>
+                        <p class="text-sm text-gray-600 mb-4">Si prefieres explotar tu creatividad con tus propias manos sin usar tecnología generativa:</p>
+                        <ul class="space-y-3 text-sm text-gray-700">
+                            <li class="flex gap-2"><i class="fas fa-palette text-blueEscolaris mt-1"></i> <strong>Elaboración:</strong> Haz tu cartel manual. Usa cartulina, acuarelas, crayones, recortes, etc. ¡El límite es tu imaginación!</li>
+                            <li class="flex gap-2"><i class="fas fa-camera text-blueEscolaris mt-1"></i> <strong>Evidencia:</strong> Sube una fotografía clara y bien iluminada de tu cartel terminado. Asegúrate de que el texto sea completamente legible.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 4. CRITERIOS DE EVALUACIÓN -->
+            <section class="bg-blueEscolaris text-white p-6 rounded-xl mt-8">
+                <div class="flex items-center gap-3 mb-4">
+                    <i class="fas fa-list-check text-2xl text-yellowEscolaris"></i>
+                    <h2 class="text-2xl font-bold">Criterios de Evaluación</h2>
+                </div>
+                <div class="space-y-3">
+                    <div class="flex items-start gap-3 bg-white/10 p-3 rounded-lg">
+                        <i class="fas fa-star text-yellowEscolaris mt-1"></i>
+                        <p><strong>Contenido Científico:</strong> La información presentada es correcta, confiable y relacionada con la Lección 8.</p>
+                    </div>
+                    <div class="flex items-start gap-3 bg-white/10 p-3 rounded-lg">
+                        <i class="fas fa-star text-yellowEscolaris mt-1"></i>
+                        <p><strong>Creatividad y Esfuerzo:</strong> El cartel es visualmente atractivo y demuestra dedicación (ya sea en la elaboración manual o en la redacción detallada del prompt de IA).</p>
+                    </div>
+                    <div class="flex items-start gap-3 bg-white/10 p-3 rounded-lg">
+                        <i class="fas fa-star text-yellowEscolaris mt-1"></i>
+                        <p><strong>Cumplimiento de Instrucciones:</strong> Se entregaron los requisitos completos según la opción elegida (Audio/Prompt en Opción A, o Fotografía clara en Opción B).</p>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </div>
+
+</body>
+</html>
